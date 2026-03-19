@@ -13,7 +13,7 @@ export default function CardItem({ title, imageUrl }: CardItemProps) {
     <motion.div
       whileHover={{ scale: 1.03 }}
       transition={{ type: "spring", stiffness: 260, damping: 18 }}
-      className="group relative h-[170px] w-full cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-black/30 p-4 shadow-lg shadow-black/30 sm:h-[180px] md:h-[150px] lg:h-[190px]"
+      className="group relative h-[170px] w-full cursor-pointer overflow-hidden rounded-2xl border border-[#EFE7D2]/20 bg-black/30 p-4 shadow-lg shadow-black/30 sm:h-[180px] md:h-[150px] lg:h-[190px]"
     >
       <Image
         src={imageUrl}
@@ -25,12 +25,12 @@ export default function CardItem({ title, imageUrl }: CardItemProps) {
       <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
       <button
         type="button"
-        className="absolute -bottom-[10px] right-0 flex items-center justify-between gap-4 whitespace-nowrap bg-black/90 text-[11px] font-semibold uppercase tracking-widest text-white/95 transition duration-300 ease-out cursor-pointer"
+        className="absolute -bottom-[10px] right-0 flex items-center justify-between gap-4 whitespace-nowrap bg-black/90 text-[11px] font-semibold uppercase tracking-widest text-[#EFE7D2] transition duration-300 ease-out cursor-pointer"
         style={{ height: "48px", borderRadius: "48px 0 0 48px", padding: "0 16px 0 28px" }}
         aria-label={title}
       >
         <span>{title}</span>
-        <span className="-mt-[5px] flex h-8 w-8 items-center justify-center rounded-full border border-white/40 text-white/90 transition duration-300 ease-out hover:scale-105">
+        <span className="-mt-[5px] flex h-8 w-8 items-center justify-center rounded-full border border-[#EFE7D2]/50 text-[#EFE7D2] transition duration-300 ease-out hover:scale-105">
           <svg
             viewBox="0 0 24 24"
             className="h-4 w-4"

@@ -1,8 +1,15 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 
-const menuItems = ["MENU", "RESERVATION", "ABOUT", "CONTACT", "BLOG"];
+const menuItems = [
+  { label: "MENU", href: "/menu" },
+  { label: "RESERVATION", href: "/reservation" },
+  { label: "ABOUT", href: "/about" },
+  { label: "CONTACT", href: "/contact" },
+  { label: "BLOG", href: "/blog" },
+];
 
 type SidebarProps = {
   isOpen: boolean;
@@ -83,20 +90,20 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
         }`}
       >
         <div className="flex h-full w-full flex-col items-center justify-center gap-8 text-center">
-          <div className="h-px w-2/3 bg-white/20" />
+          <div className="h-px w-2/3 bg-[#EFE7D2]/20" />
           <nav className="flex flex-col items-center gap-6">
             {menuItems.map((item) => (
-              <button
-                key={item}
-                type="button"
-                className="font-serif text-lg uppercase tracking-[0.25em] text-white/90 transition hover:text-white"
+              <Link
+                key={item.label}
+                href={item.href}
+                className="font-serif text-lg uppercase tracking-[0.25em] text-[#EFE7D2] transition hover:text-[#EFE7D2]"
                 onClick={onClose}
               >
-                {item}
-              </button>
+                {item.label}
+              </Link>
             ))}
           </nav>
-          <div className="h-px w-2/3 bg-white/20" />
+          <div className="h-px w-2/3 bg-[#EFE7D2]/20" />
         </div>
       </div>
     </div>

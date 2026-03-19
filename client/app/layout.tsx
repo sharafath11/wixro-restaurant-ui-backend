@@ -26,7 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${manrope.variable} ${playfair.variable} antialiased bg-black text-white`}
+        className={`${manrope.variable} ${playfair.variable} antialiased bg-black text-[#EFE7D2]`}
       >
         {children}
       </body>

@@ -11,7 +11,7 @@ export default function Hero() {
       className="absolute bottom-6 left-8 z-10 text-left md:bottom-8 md:left-10"
     >
       <div className="flex items-end gap-6">
-        <h1 className="font-serif text-5xl font-light tracking-[0.2em] text-white/95 sm:text-6xl md:text-7xl lg:text-8xl">
+        <h1 className="font-serif text-5xl font-light tracking-[0.2em] text-[#EFE7D2] sm:text-6xl md:text-7xl lg:text-8xl">
           SUSHI
           <br />
           SENSATION
