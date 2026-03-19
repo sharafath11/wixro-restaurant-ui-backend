@@ -48,35 +48,17 @@ function MenuCategory({ category }: { category: MenuCategoryData }) {
       <div className="pb-3 pt-6">
        
         <div className="flex items-center justify-center gap-4 text-center">
-          <svg
-            viewBox="0 0 60 10"
-            className="h-3 w-12 text-[#EFE7D2]/45"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.4"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M58 5H4" />
-            <path d="M10 1 4 5l6 4" />
-          </svg>
+          <div className="flex items-center gap-0">
+            <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D226]" />
+            <div className="h-px w-10 bg-[#EFE7D226]" />
+          </div>
           <h3 className="text-sm font-semibold tracking-[0.35em] text-[#EFE7D2]">
             {category.category.toUpperCase()}
           </h3>
-          <svg
-            viewBox="0 0 60 10"
-            className="h-3 w-12 text-[#EFE7D2]/45"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.4"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M2 5h54" />
-            <path d="m50 1 8 4-8 4" />
-          </svg>
+          <div className="flex items-center gap-0">
+            <div className="h-px w-10 bg-[#EFE7D226]" />
+            <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D226]" />
+          </div>
         </div>
       </div>
       <div>

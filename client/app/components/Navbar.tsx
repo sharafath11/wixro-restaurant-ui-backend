@@ -20,7 +20,7 @@ export default function Navbar() {
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease: "easeOut" }}
-        className="absolute left-[50px] right-2 top-[50px] z-20 flex items-center justify-between rounded-xl border border-[#EFE7D2]/20 bg-black/45 px-5 py-3 backdrop-blur-md md:left-[50px] md:right-auto md:top-[50px] md:rounded-2xl md:px-8"
+        className="absolute left-[50px] right-2 top-[50px] z-20 flex items-center justify-between rounded-xl border border-[#EFE7D2]/20 bg-[#0A0B0A] px-5 py-3 backdrop-blur-md md:left-[50px] md:right-auto md:top-[50px] md:rounded-2xl md:px-8"
       >
         <div className="flex items-center gap-5">
           <button
