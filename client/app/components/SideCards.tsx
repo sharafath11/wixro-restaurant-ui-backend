@@ -12,7 +12,7 @@ export default function SideCards() {
             key={card.title}
             title={card.title}
             imageUrl={card.imageUrl}
-            href={card.href}
+            href={card.href||""}
           />
         ))}
       </div>

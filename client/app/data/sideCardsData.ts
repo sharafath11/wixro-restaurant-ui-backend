@@ -13,9 +13,11 @@ export const sideCards: SideCardData[] = [
   {
     title: "RESERVATION",
     imageUrl: "/images/reservationImage.png",
+    href:"/reservation"
   },
   {
     title: "OUR RESTAURANT",
     imageUrl: "/images/restorentImage.png",
+    href:"/ourrestorunt"
   },
 ];
