@@ -6,6 +6,7 @@ import { useMemo, useState } from "react";
 
 import { menu, type MenuCategoryData, type MenuItemData } from "../data/menuData";
 import Navbar from "../components/Navbar";
+import { SideOrnament } from "../components/Ornament";
 
 function MenuItem({ item }: { item: MenuItemData }) {
   const hasDescription = Boolean(item.description?.trim());
@@ -46,19 +47,12 @@ function MenuCategory({ category }: { category: MenuCategoryData }) {
   return (
     <section className="space-y-2">
       <div className="pb-3 pt-6">
-       
         <div className="flex items-center justify-center gap-4 text-center">
-          <div className="flex items-center gap-0">
-            <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D226]" />
-            <div className="h-px w-10 bg-[#EFE7D226]" />
-          </div>
+          <SideOrnament direction="left" />
           <h3 className="text-sm font-semibold tracking-[0.35em] text-[#EFE7D2]">
             {category.category.toUpperCase()}
           </h3>
-          <div className="flex items-center gap-0">
-            <div className="h-px w-10 bg-[#EFE7D226]" />
-            <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D226]" />
-          </div>
+          <SideOrnament direction="right" />
         </div>
       </div>
       <div>
@@ -86,9 +80,7 @@ export default function MenuPage() {
       className="min-h-screen w-full bg-black text-[#EFE7D2]"
     >
       <div className="flex min-h-screen w-full flex-col gap-8 px-6 py-8 lg:flex-row lg:gap-10 lg:px-10">
-      
         <section className="w-full space-y-6 lg:w-1/2">
-           
           <div className="relative overflow-hidden rounded-3xl border border-[#EFE7D2]/20 bg-white/5">
             <div className="relative h-[55vh] w-full lg:h-[80vh]">
               <Navbar />

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Navbar from "../components/Navbar";
+import { DiamondSeparator, SideOrnament } from "../components/Ornament";
 
 const heroImage = "/images/book-a-table.jpg";
 
@@ -36,17 +37,19 @@ export default function ReservationPage() {
             <div className="mt-2 w-full">
               <div className="space-y-3 text-center">
                 <div className="flex items-center justify-center gap-4">
-                  <div className="flex items-center gap-0">
-                    <div className="h-3 w-3 rotate-45 border border-[#EFE7D226]" />
-                    <div className="h-px w-16 bg-[#EFE7D226]" />
-                  </div>
+                  <SideOrnament
+                    direction="left"
+                    diamondSizeClassName="h-3 w-3"
+                    lineWidthClassName="w-16"
+                  />
                   <h1 className="font-serif text-2xl tracking-[0.3em] text-[#EFE7D2]">
                     RESERVATION
                   </h1>
-                  <div className="flex items-center gap-0">
-                    <div className="h-px w-16 bg-[#EFE7D226]" />
-                    <div className="h-3 w-3 rotate-45 border border-[#EFE7D226]" />
-                  </div>
+                  <SideOrnament
+                    direction="right"
+                    diamondSizeClassName="h-3 w-3"
+                    lineWidthClassName="w-16"
+                  />
                 </div>
                 <p className="text-xs uppercase tracking-[0.26em] text-[#EFE7D2]/70">
                   Secure your spot at Qitchen, where exceptional sushi and a
@@ -95,16 +98,15 @@ export default function ReservationPage() {
                 </button>
               </form>
             </div>
-           <div className="mt-auto w-full pt-16">
-  {/* Changed max-w-sm to max-w-xl and px-6 to px-12 */}
-  <div className="mx-auto flex w-full max-w-xl items-center justify-center gap-6 rounded-2xl border border-[#EFE7D226] px-12 py-3 text-[10px] uppercase tracking-[0.3em] text-[#EFE7D2]/55">
-    <span>By Pawel Gola</span>
-    <span className="h-1.5 w-1.5 rotate-45 border border-[#EFE7D226]" />
-    <span>Licensing</span>
-    <span className="h-1.5 w-1.5 rotate-45 border border-[#EFE7D226]" />
-    <span>Styleguide</span>
-  </div>
-</div>
+            <div className="mt-auto w-full pt-16">
+              <div className="mx-auto flex w-full max-w-xl items-center justify-center gap-6 rounded-2xl border border-[#EFE7D226] px-12 py-3 text-[10px] uppercase tracking-[0.3em] text-[#EFE7D2]/55">
+                <span>By Pawel Gola</span>
+                <DiamondSeparator />
+                <span>Licensing</span>
+                <DiamondSeparator />
+                <span>Styleguide</span>
+              </div>
+            </div>
           </div>
           
         </section>

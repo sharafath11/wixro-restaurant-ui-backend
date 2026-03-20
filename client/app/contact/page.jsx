@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import NavBar from "../components/Navbar";
+import { DiamondSeparator, SideOrnament } from "../components/Ornament";
 
 export default function ContactPage() {
   const contactHeroImg = "/images/contact-hero.jpg";
@@ -44,15 +46,19 @@ export default function ContactPage() {
                 <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] px-5 py-5">
                   <div className="text-center">
                     <div className="flex items-center justify-center gap-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/70">
-                      <div className="flex items-center gap-0">
-                        <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D21A]" />
-                        <div className="h-px w-6 bg-[#EFE7D21A]" />
-                      </div>
+                      <SideOrnament
+                        direction="left"
+                        diamondClassName="border-[#EFE7D21A]"
+                        lineClassName="bg-[#EFE7D21A]"
+                        lineWidthClassName="w-6"
+                      />
                       <span>OPENING HOURS</span>
-                      <div className="flex items-center gap-0">
-                        <div className="h-px w-6 bg-[#EFE7D21A]" />
-                        <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D21A]" />
-                      </div>
+                      <SideOrnament
+                        direction="right"
+                        diamondClassName="border-[#EFE7D21A]"
+                        lineClassName="bg-[#EFE7D21A]"
+                        lineWidthClassName="w-6"
+                      />
                     </div>
                   </div>
 
@@ -103,6 +109,20 @@ export default function ContactPage() {
               <div className="grid gap-4 lg:grid-cols-[1fr_1fr]">
                 <div className="relative h-[220px] overflow-hidden rounded-2xl border border-[#EFE7D21A] lg:h-auto">
                   <Image src={mapImg} alt="Map" fill className="object-cover" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+
+                  <Link
+                    href="https://www.google.com/maps/search/?api=1&query=23+Greenfield+Avenue+Prague+120+00"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="absolute -bottom-[10px] right-0 flex items-center gap-4 bg-black/90 px-4 py-0 pl-7 text-[11px] font-semibold uppercase tracking-widest text-[#EFE7D2]"
+                    style={{ height: "48px", borderRadius: "48px 0 0 48px" }}
+                  >
+                    <span>SHOW ROUTE</span>
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#EFE7D2]/50">
+                      →
+                    </span>
+                  </Link>
                 </div>
 
                 <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] px-6 py-6">
@@ -132,10 +152,12 @@ export default function ContactPage() {
                     </div>
 
                     {/* FOLLOW */}
-                    <div className="flex flex-col gap-2">
-                      <span>FOLLOW</span>
+                    <div className="flex flex-col items-center gap-3 pt-2">
+                      <span className="text-[10px] tracking-[0.35em] text-[#EFE7D2]/70">
+                        FOLLOW
+                      </span>
 
-                      <div className="flex items-center gap-4">
+                      <div className="flex items-center justify-center gap-4">
                         {/* Facebook */}
                         <a
                           href="#"
@@ -199,12 +221,12 @@ export default function ContactPage() {
               </div>
 
               {/* FOOTER */}
-              <div className="flex justify-center pt-2">
-                <div className="flex items-center gap-6 rounded-full border border-[#EFE7D21A] bg-white/5 px-6 py-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/50">
+              <div className="w-full flex justify-center pt-2">
+                <div className="flex w-full max-w-xl items-center justify-center gap-6 rounded-full border border-[#EFE7D21A] bg-white/5 px-6 py-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/50">
                   <span>By Pavel Gola</span>
-                  <span className="h-1.5 w-1.5 rotate-45 border border-[#EFE7D21A]" />
+                  <DiamondSeparator className="border-[#EFE7D21A]" />
                   <span>Licensing</span>
-                  <span className="h-1.5 w-1.5 rotate-45 border border-[#EFE7D21A]" />
+                  <DiamondSeparator className="border-[#EFE7D21A]" />
                   <span>Styleguide</span>
                 </div>
               </div>

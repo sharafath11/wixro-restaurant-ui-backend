@@ -36,7 +36,7 @@ export default function Navbar() {
             </span>
           </button>
           <div className="text-[12px] font-semibold tracking-[0.35em] text-[#EFE7D2]">
-            QITCHEN
+            <Link href={"/"}>QITCHEN</Link>
           </div>
         </div>
         <div className="hidden items-center gap-6 md:flex md:ml-8">

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SideOrnament } from "../components/Ornament";
 import Navbar from "../components/Navbar";
 
 export default function AboutPage() {
@@ -132,17 +133,19 @@ export default function AboutPage() {
                 {/* STORY */}
                 <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-6 text-center">
                   <div className="flex items-center justify-center gap-3">
-                    <div className="flex items-center gap-0">
-                      <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D21A]" />
-                      <div className="h-px w-10 bg-[#EFE7D21A]" />
-                    </div>
+                    <SideOrnament
+                      direction="left"
+                      diamondClassName="border-[#EFE7D21A]"
+                      lineClassName="bg-[#EFE7D21A]"
+                    />
                     <p className="text-[10px] tracking-[0.35em] text-[#EFE7D2]/60">
                       OUR STORY
                     </p>
-                    <div className="flex items-center gap-0">
-                      <div className="h-px w-10 bg-[#EFE7D21A]" />
-                      <div className="h-2.5 w-2.5 rotate-45 border border-[#EFE7D21A]" />
-                    </div>
+                    <SideOrnament
+                      direction="right"
+                      diamondClassName="border-[#EFE7D21A]"
+                      lineClassName="bg-[#EFE7D21A]"
+                    />
                   </div>
 
                   <p className="mt-4 max-w-[320px] text-[12px] leading-[1.8] text-[#EFE7D2]/50 mx-auto">
