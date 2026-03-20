@@ -2,8 +2,8 @@ import Image from "next/image";
 import { Playfair_Display } from "next/font/google";
 import { notFound } from "next/navigation";
 
+import FooterMeta from "../../components/FooterMeta";
 import Navbar from "../../components/Navbar";
-import { DiamondSeparator } from "../../components/Ornament";
 import { blogData, singleBlogData } from "../../data/blogData";
 
 const serif = Playfair_Display({
@@ -48,9 +48,11 @@ export default async function BlogDetailsPage({
           <Navbar />
         </section>
 
-        <section className="flex flex-col justify-between rounded-[18px] border border-[#EFE7D21A] bg-[#0c0c0c] px-[42px] py-[48px]">
-          <div>
-
+        <section className="flex flex-col">
+          <div
+            className="rounded-[18px] border border-[#EFE7D21A] bg-[#0c0c0c] px-[42px] py-[48px]"
+            style={{ height: "-webkit-fill-available" }}
+          >
             <h1
               className={`${serif.className} mb-[38px] text-center text-[44px] font-medium leading-[1.25] tracking-[0.04em] whitespace-pre-line`}
             >
@@ -70,21 +72,8 @@ export default async function BlogDetailsPage({
               ))}
             </div>
           </div>
-
-          <div className="mt-[40px] flex justify-center">
-            <div className="flex items-center gap-[18px] rounded-full border border-[#EFE7D21A] bg-white/[0.04] px-[22px] py-[10px] text-[10px] tracking-[0.35em] text-[#EFE7D2]/50">
-              <span>By Pavel Gola</span>
-              <DiamondSeparator
-                className="border-[#EFE7D21A]"
-                sizeClassName="h-[6px] w-[6px]"
-              />
-              <span>Licensing</span>
-              <DiamondSeparator
-                className="border-[#EFE7D21A]"
-                sizeClassName="h-[6px] w-[6px]"
-              />
-              <span>Styleguide</span>
-            </div>
+          <div className="mt-[18px]">
+            <FooterMeta align="right" />
           </div>
         </section>
       </div>

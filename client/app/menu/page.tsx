@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useMemo, useState } from "react";
 
+import FooterMeta from "../components/FooterMeta";
 import { menu, type MenuCategoryData, type MenuItemData } from "../data/menuData";
 import Navbar from "../components/Navbar";
 import { SideOrnament } from "../components/Ornament";
@@ -12,9 +12,9 @@ function MenuItem({ item }: { item: MenuItemData }) {
   const hasDescription = Boolean(item.description?.trim());
 
   return (
-    <div className="group rounded-xl border-b border-[#EFE7D2]/20 px-2 py-5 transition-colors duration-300 hover:bg-white/5">
+    <div className="group rounded-xl px-4 py-5 transition-colors duration-300 hover:bg-white/5">
       <div className="flex items-start gap-4">
-        <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#EFE7D2]/20 bg-white/5">
+        <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-[#EFE7D21A] bg-white/5">
           <Image
             src={item.imageUrl}
             alt={item.name}
@@ -55,7 +55,7 @@ function MenuCategory({ category }: { category: MenuCategoryData }) {
           <SideOrnament direction="right" />
         </div>
       </div>
-      <div>
+      <div className="space-y-3">
         {category.items.map((item) => (
           <MenuItem key={item.name} item={item} />
         ))}
@@ -66,11 +66,6 @@ function MenuCategory({ category }: { category: MenuCategoryData }) {
 
 export default function MenuPage() {
   const heroImage = "/images/menuHeroImage.jpg";
-  const [activeCategory, setActiveCategory] = useState(menu[0]?.category ?? "");
-  const filteredMenu = useMemo(
-    () => menu.filter((category) => category.category === activeCategory),
-    [activeCategory]
-  );
 
   return (
     <motion.main
@@ -95,7 +90,7 @@ export default function MenuPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
               <div className="absolute bottom-8 left-6 space-y-2">
                 <h2 className="text-4xl font-light tracking-[0.2em] text-[#EFE7D2] sm:text-5xl">
-                  {activeCategory || "MENU"}
+                  MENU
                 </h2>
               </div>
             </div>
@@ -103,26 +98,18 @@ export default function MenuPage() {
         </section>
 
         <section className="w-full lg:w-1/2">
-          <div className="mb-6 flex flex-wrap items-center justify-center gap-3">
-            {menu.map((category) => (
-              <button
-                key={category.category}
-                type="button"
-                onClick={() => setActiveCategory(category.category)}
-                className={`rounded-full border px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.3em] transition ${
-                  activeCategory === category.category
-                    ? "border-[#EFE7D2]/80 text-[#EFE7D2]"
-                    : "border-[#EFE7D2]/25 text-[#EFE7D2]/70 hover:border-[#EFE7D2]/60 hover:text-[#EFE7D2]"
-                }`}
-              >
-                {category.category}
-              </button>
-            ))}
+          <div
+            className="rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-5 sm:p-6"
+            style={{ height: "-webkit-fill-available" }}
+          >
+            <div className="space-y-10">
+              {menu.map((category) => (
+                <MenuCategory key={category.category} category={category} />
+              ))}
+            </div>
           </div>
-          <div className="space-y-10">
-            {filteredMenu.map((category) => (
-              <MenuCategory key={category.category} category={category} />
-            ))}
+          <div className="pt-3">
+            <FooterMeta />
           </div>
         </section>
       </div>

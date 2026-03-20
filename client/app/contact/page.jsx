@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import FooterMeta from "../components/FooterMeta";
 import NavBar from "../components/Navbar";
-import { DiamondSeparator, SideOrnament } from "../components/Ornament";
+import { SideOrnament } from "../components/Ornament";
 
 export default function ContactPage() {
   const contactHeroImg = "/images/contact-hero.jpg";
@@ -38,8 +39,12 @@ export default function ContactPage() {
           </div>
 
           {/* RIGHT SIDE */}
-          <div className="h-full rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6">
-            <div className="grid gap-4">
+          <div className="flex flex-col">
+            <div
+              className="rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6"
+              style={{ height: "-webkit-fill-available" }}
+            >
+              <div className="grid gap-4">
               {/* TOP SECTION */}
               <div className="grid gap-4 lg:grid-cols-2">
                 {/* OPENING HOURS */}
@@ -220,16 +225,10 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* FOOTER */}
-              <div className="w-full flex justify-center pt-2">
-                <div className="flex w-full max-w-xl items-center justify-center gap-6 rounded-full border border-[#EFE7D21A] bg-white/5 px-6 py-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/50">
-                  <span>By Pavel Gola</span>
-                  <DiamondSeparator className="border-[#EFE7D21A]" />
-                  <span>Licensing</span>
-                  <DiamondSeparator className="border-[#EFE7D21A]" />
-                  <span>Styleguide</span>
-                </div>
-              </div>
+            </div>
+          </div>
+            <div className="w-full pt-4">
+              <FooterMeta />
             </div>
           </div>
         </section>

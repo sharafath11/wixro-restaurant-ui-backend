@@ -1,4 +1,5 @@
 import Image from "next/image";
+import FooterMeta from "../components/FooterMeta";
 import { SideOrnament } from "../components/Ornament";
 import Navbar from "../components/Navbar";
 
@@ -39,12 +40,16 @@ export default function AboutPage() {
           </div>
 
           {/* RIGHT PANEL */}
-          <div className="h-full rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6">
-            <div className="grid gap-4">
+          <div className="flex flex-col">
+            <div
+              className="rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6"
+              style={{ height: "-webkit-fill-available" }}
+            >
+              <div className="grid gap-4">
               {/* TOP SECTION */}
-              <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+                <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
                 {/* TEXT */}
-                <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-6 flex flex-col gap-4">
+                  <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-6 flex flex-col gap-4">
                   <h2 className="text-[18px] leading-[1.3] tracking-[0.16em] text-[#EFE7D2]/90">
                     SUSHI ARTISTRY <br /> REDEFINED
                   </h2>
@@ -57,7 +62,7 @@ export default function AboutPage() {
                 </div>
 
                 {/* IMAGE */}
-                <div className="relative h-[220px] overflow-hidden rounded-2xl border border-[#EFE7D21A]">
+                  <div className="relative h-[220px] overflow-hidden rounded-2xl border border-[#EFE7D21A]">
                   <Image
                     src={aboutImage1}
                     alt="Restaurant interior"
@@ -68,7 +73,7 @@ export default function AboutPage() {
               </div>
 
               {/* AWARDS */}
-              <div className="grid gap-4 sm:grid-cols-3">
+                <div className="grid gap-4 sm:grid-cols-3">
                 {[
                   {
                     label: "TRIP ADVISOR",
@@ -119,9 +124,9 @@ export default function AboutPage() {
               </div>
 
               {/* LOWER SECTION */}
-              <div className="grid gap-4 lg:grid-cols-2">
+                <div className="grid gap-4 lg:grid-cols-2">
                 {/* IMAGE */}
-                <div className="relative h-[200px] overflow-hidden rounded-xl border border-[#EFE7D21A] lg:h-auto">
+                  <div className="relative h-[200px] overflow-hidden rounded-xl border border-[#EFE7D21A] lg:h-auto">
                   <Image
                     src={aboutImage2}
                     alt="Chef cooking"
@@ -131,7 +136,7 @@ export default function AboutPage() {
                 </div>
 
                 {/* STORY */}
-                <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-6 text-center">
+                  <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-6 text-center">
                   <div className="flex items-center justify-center gap-3">
                     <SideOrnament
                       direction="left"
@@ -149,7 +154,7 @@ export default function AboutPage() {
                   </div>
 
                   <p className="mt-4 max-w-[320px] text-[12px] leading-[1.8] text-[#EFE7D2]/50 mx-auto">
-                    Founded with a passion for culinary excellence, Qitchen's
+                    Founded with a passion for culinary excellence, Qitchen&apos;s
                     journey began in the heart of Prague. Over years, it evolved
                     into a haven for sushi enthusiasts, celebrated for its
                     artful mastery and devotion to redefining gastronomy.
@@ -157,22 +162,10 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              {/* FOOTER META */}
-              <div className="flex justify-center mt-6">
-  <div className="flex items-center gap-6 px-6 py-3 rounded-full border border-white/10 bg-white/5 backdrop-blur-md text-[10px] tracking-[0.35em] text-[#EFE7D2]/50">
-    
-    <span className="whitespace-nowrap">By Pavel Gola</span>
-    
-    <span className="w-[3px] h-[3px] rounded-full bg-[#EFE7D2]/30"></span>
-    
-    <span className="whitespace-nowrap">Licensing</span>
-    
-    <span className="w-[3px] h-[3px] rounded-full bg-[#EFE7D2]/30"></span>
-    
-    <span className="whitespace-nowrap">Styleguide</span>
-
-  </div>
-</div>
+              </div>
+            </div>
+            <div className="mt-6">
+              <FooterMeta />
             </div>
           </div>
         </section>

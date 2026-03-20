@@ -1,6 +1,7 @@
 import Image from "next/image";
+import FooterMeta from "../components/FooterMeta";
 import Navbar from "../components/Navbar";
-import { DiamondSeparator, SideOrnament } from "../components/Ornament";
+import { SideOrnament } from "../components/Ornament";
 
 const heroImage = "/images/book-a-table.jpg";
 
@@ -29,12 +30,16 @@ export default function ReservationPage() {
           </div>
         </section>
 
-        <section className="relative flex w-full items-stretch justify-center overflow-hidden rounded-2xl border border-[#EFE7D226] bg-[#0a0a0a] px-6 py-10 lg:w-1/2 lg:px-12">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(255,255,255,0.08),_transparent_60%)]" />
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,_rgba(255,255,255,0.04),_transparent_45%)]" />
+        <section className="flex w-full flex-col lg:w-1/2">
+          <div
+            className="relative flex items-stretch justify-center overflow-hidden rounded-2xl border border-[#EFE7D226] bg-[#0a0a0a] px-6 py-10 lg:px-12"
+            style={{ height: "-webkit-fill-available" }}
+          >
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(255,255,255,0.08),_transparent_60%)]" />
+            <div className="absolute inset-0 bg-[linear-gradient(135deg,_rgba(255,255,255,0.04),_transparent_45%)]" />
 
-          <div className="relative flex h-full w-full max-w-md flex-col items-center">
-            <div className="mt-2 w-full">
+            <div className="relative flex h-full w-full max-w-md flex-col items-center">
+              <div className="mt-2 w-full">
               <div className="space-y-3 text-center">
                 <div className="flex items-center justify-center gap-4">
                   <SideOrnament
@@ -98,19 +103,12 @@ export default function ReservationPage() {
                 </button>
               </form>
             </div>
-            <div className="mt-auto w-full pt-16">
-              <div className="mx-auto flex w-full max-w-xl items-center justify-center gap-6 rounded-2xl border border-[#EFE7D226] px-12 py-3 text-[10px] uppercase tracking-[0.3em] text-[#EFE7D2]/55">
-                <span>By Pawel Gola</span>
-                <DiamondSeparator />
-                <span>Licensing</span>
-                <DiamondSeparator />
-                <span>Styleguide</span>
-              </div>
             </div>
           </div>
-          
+          <div className="pt-4">
+            <FooterMeta />
+          </div>
         </section>
-        
       </div>
     </main>
   );
