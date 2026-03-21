@@ -8,10 +8,10 @@ export default function Hero() {
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.9, ease: "easeOut", delay: 0.15 }}
-      className="absolute bottom-6 left-8 z-10 text-left md:bottom-8 md:left-10"
+      className="absolute bottom-5 left-4 right-4 z-10 text-left sm:bottom-6 sm:left-6 sm:right-6 md:bottom-8 md:left-10 md:right-10"
     >
-      <div className="flex items-end gap-6">
-        <h1 className="font-serif text-5xl font-light tracking-[0.2em] text-[#EFE7D2] sm:text-6xl md:text-7xl lg:text-8xl">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
+        <h1 className="font-serif text-[2.5rem] font-light leading-[0.95] tracking-[0.16em] text-[#EFE7D2] sm:text-6xl md:text-7xl lg:text-8xl">
           SUSHI
           <br />
           SENSATION
@@ -22,7 +22,7 @@ export default function Hero() {
           viewBox="0 0 188 100"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="h-auto w-[160px] shrink-0 sm:w-[176px] md:w-[188px]"
+          className="h-auto w-[132px] shrink-0 self-end sm:w-[176px] md:w-[188px]"
           aria-label="Social links"
           role="img"
         >

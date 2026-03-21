@@ -27,13 +27,13 @@ export default function AboutPage() {
             <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60" />
 
             {/* navbar */}
-            <div className="absolute top-0 left-0 w-full px-6 py-5">
+            <div className="absolute top-0 left-0 w-full px-4 py-4 sm:px-6 sm:py-5">
               <Navbar />
             </div>
 
             {/* ABOUT text */}
-            <div className="absolute bottom-6 left-6">
-              <h1 className="text-[58px] font-light tracking-[0.2em] sm:text-[64px] lg:text-[72px]">
+            <div className="absolute bottom-5 left-4 right-4 sm:bottom-6 sm:left-6">
+              <h1 className="text-[2.75rem] font-light tracking-[0.18em] sm:text-[64px] lg:text-[72px]">
                 ABOUT
               </h1>
             </div>
@@ -49,12 +49,12 @@ export default function AboutPage() {
               {/* TOP SECTION */}
                 <div className="grid gap-3 lg:grid-cols-[1.15fr_0.85fr]">
                 {/* TEXT */}
-                  <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-5 flex flex-col gap-3">
-                  <h2 className="text-[18px] leading-[1.3] tracking-[0.16em] text-[#EFE7D2]/90">
+                  <div className="flex flex-col gap-3 rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-5">
+                  <h2 className="text-[17px] leading-[1.3] tracking-[0.14em] text-[#EFE7D2]/90 sm:text-[18px] sm:tracking-[0.16em]">
                     SUSHI ARTISTRY <br /> REDEFINED
                   </h2>
 
-                  <p className="text-[13px] leading-[1.85] text-[#EFE7D2]/55 max-w-[90%]">
+                  <p className="max-w-full text-[13px] leading-[1.85] text-[#EFE7D2]/55 sm:max-w-[90%]">
                     Where culinary craftsmanship meets modern elegance. Indulge
                     in the finest sushi, expertly curated to elevate your dining
                     experience.
@@ -139,7 +139,7 @@ export default function AboutPage() {
 
                 {/* STORY */}
                   <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-5 text-center">
-                  <div className="flex items-center justify-center gap-3">
+                  <div className="flex flex-wrap items-center justify-center gap-3">
                     <SideOrnament
                       direction="left"
                       diamondClassName="border-[#EFE7D21A]"

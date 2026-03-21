@@ -17,14 +17,14 @@ export default function ReservationPage() {
             fill
             priority
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className=""
+            className="object-cover"
           />
           <div className="absolute inset-0 bg-black/35" />
-          <div className="absolute bottom-8 left-6 sm:left-8">
-            <h2 className="font-serif text-4xl font-medium tracking-[0.18em] text-[#EFE7D2] sm:text-5xl">
+          <div className="absolute bottom-6 left-4 right-4 sm:bottom-8 sm:left-8 sm:right-8">
+            <h2 className="font-serif text-[2.35rem] font-medium tracking-[0.14em] text-[#EFE7D2] sm:text-5xl sm:tracking-[0.18em]">
               BOOK
             </h2>
-            <h2 className="font-serif text-4xl font-medium tracking-[0.18em] text-[#EFE7D2] sm:text-5xl">
+            <h2 className="font-serif text-[2.35rem] font-medium tracking-[0.14em] text-[#EFE7D2] sm:text-5xl sm:tracking-[0.18em]">
               A TABLE
             </h2>
           </div>
@@ -41,7 +41,7 @@ export default function ReservationPage() {
             <div className="relative flex h-full w-full max-w-md flex-col items-center">
               <div className="mt-2 w-full">
               <div className="space-y-3 text-center">
-                <div className="flex items-center justify-center gap-4">
+                <div className="flex flex-wrap items-center justify-center gap-4">
                   <SideOrnament
                     direction="left"
                     diamondSizeClassName="h-3 w-3"
@@ -62,7 +62,7 @@ export default function ReservationPage() {
                 </p>
               </div>
 
-              <form className="mx-auto mt-6 max-w-sm space-y-3">
+              <form className="mx-auto mt-6 w-full max-w-sm space-y-3">
                 <input
                   type="text"
                   placeholder="Name"
@@ -78,7 +78,7 @@ export default function ReservationPage() {
                   placeholder="Email"
                   className="h-10 w-full rounded-md border border-[#EFE7D2]/20 bg-black/40 px-3 text-sm text-[#EFE7D2] placeholder:text-[#EFE7D2]/45 focus:border-[#EFE7D2]/50 focus:outline-none"
                 />
-                <div className="grid grid-cols-3 gap-2">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                   <input
                     type="text"
                     placeholder="Guests"

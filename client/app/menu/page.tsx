@@ -47,9 +47,9 @@ function MenuCategory({ category }: { category: MenuCategoryData }) {
   return (
     <section className="space-y-2">
       <div className="pb-3 pt-6">
-        <div className="flex items-center justify-center gap-4 text-center">
+        <div className="flex flex-wrap items-center justify-center gap-4 text-center">
           <SideOrnament direction="left" />
-          <h3 className="text-sm font-semibold tracking-[0.35em] text-[#EFE7D2]">
+          <h3 className="text-sm font-semibold tracking-[0.28em] text-[#EFE7D2] sm:tracking-[0.35em]">
             {category.category.toUpperCase()}
           </h3>
           <SideOrnament direction="right" />
@@ -74,7 +74,7 @@ export default function MenuPage() {
       transition={{ duration: 0.8, ease: "easeOut" }}
       className="min-h-screen w-full bg-black text-[#EFE7D2]"
     >
-      <div className="flex min-h-screen w-full flex-col gap-8 px-6 py-8 lg:flex-row lg:gap-10 lg:px-10">
+      <div className="flex min-h-screen w-full flex-col gap-8 px-4 py-6 sm:px-6 sm:py-8 lg:flex-row lg:gap-10 lg:px-10">
         <section className="w-full space-y-6 lg:w-1/2">
           <div className="relative overflow-hidden rounded-3xl border border-[#EFE7D2]/20 bg-white/5">
             <div className="relative h-[55vh] w-full lg:h-[80vh]">
@@ -88,8 +88,8 @@ export default function MenuPage() {
                 className="object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-              <div className="absolute bottom-8 left-6 space-y-2">
-                <h2 className="text-4xl font-light tracking-[0.2em] text-[#EFE7D2] sm:text-5xl">
+              <div className="absolute bottom-6 left-4 right-4 space-y-2 sm:bottom-8 sm:left-6">
+                <h2 className="text-[2.5rem] font-light tracking-[0.16em] text-[#EFE7D2] sm:text-5xl sm:tracking-[0.2em]">
                   MENU
                 </h2>
               </div>

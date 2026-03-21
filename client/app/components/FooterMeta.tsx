@@ -19,11 +19,11 @@ export default function FooterMeta({
   return (
     <div className={`flex w-full ${alignmentClasses[align]}`}>
       <div
-        className={`flex w-full flex-wrap items-center justify-center gap-x-[18px] gap-y-3 rounded-full border border-[#EFE7D21A] bg-white/[0.04] px-[34px] py-[10px] text-center text-[10px] tracking-[0.35em] text-[#EFE7D2]/50 ${className}`}
+        className={`flex w-full flex-wrap items-center justify-center gap-x-3 gap-y-3 rounded-[24px] border border-[#EFE7D21A] bg-white/[0.04] px-4 py-3 text-center text-[9px] tracking-[0.28em] text-[#EFE7D2]/50 sm:rounded-full sm:px-[34px] sm:py-[10px] sm:text-[10px] sm:tracking-[0.35em] ${className}`}
       >
         {items.map((item, index) => (
-          <div key={item} className="flex items-center gap-[18px]">
-            <span className=" px-3 py-1 whitespace-nowrap">
+          <div key={item} className="flex items-center gap-3 sm:gap-[18px]">
+            <span className="px-2 py-1 whitespace-nowrap sm:px-3">
               {item}
             </span>
             {index < items.length - 1 ? (

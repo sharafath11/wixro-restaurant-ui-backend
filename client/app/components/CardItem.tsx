@@ -28,11 +28,11 @@ export default function CardItem({ title, imageUrl, href }: CardItemProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
 
         <div
-          className="absolute -bottom-[10px] right-0 flex items-center gap-4 bg-black/90 text-[11px] font-semibold uppercase tracking-widest text-[#EFE7D2]"
-          style={{ height: "48px", borderRadius: "48px 0 0 48px", padding: "0 16px 0 28px" }}
+          className="absolute bottom-3 right-0 flex max-w-[calc(100%-12px)] items-center gap-3 bg-black/90 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#EFE7D2] sm:text-[11px] sm:tracking-widest"
+          style={{ height: "44px", borderRadius: "44px 0 0 44px", padding: "0 14px 0 20px" }}
         >
-          <span>{title}</span>
-          <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#EFE7D2]/50">
+          <span className="truncate">{title}</span>
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#EFE7D2]/50 sm:h-8 sm:w-8">
             →
           </span>
         </div>

@@ -20,7 +20,7 @@ export default function Navbar() {
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease: "easeOut" }}
-        className="absolute left-[50px] right-2 top-[50px] z-20 flex items-center justify-between rounded-xl border border-[#EFE7D2]/20 bg-[#0A0B0A] px-5 py-3 backdrop-blur-md md:left-[50px] md:right-auto md:top-[50px] md:rounded-2xl md:px-8"
+        className="absolute left-4 right-4 top-4 z-20 flex items-center justify-between gap-4 rounded-xl border border-[#EFE7D2]/20 bg-[#0A0B0A] px-4 py-3 backdrop-blur-md sm:left-6 sm:right-6 sm:top-6 sm:px-5 md:left-[50px] md:right-auto md:top-[50px] md:rounded-2xl md:px-8"
       >
         <div className="flex items-center gap-5">
           <button
@@ -50,7 +50,7 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
-        <div className="flex items-center gap-4 text-[10px] font-medium uppercase tracking-[0.3em] text-[#EFE7D2]/80 md:hidden">
+        <div className="hidden items-center gap-4 text-[10px] font-medium uppercase tracking-[0.3em] text-[#EFE7D2]/80 sm:flex md:hidden">
           {navItems.map((item) => (
             <Link
               key={item.label}

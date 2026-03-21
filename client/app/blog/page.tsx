@@ -11,7 +11,7 @@ export default function BlogPage() {
     <main className="min-h-screen bg-[#0b0b0b] px-4 py-6 text-[#EFE7D2] lg:px-8">
       <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:min-h-[calc(100vh-48px)]">
         {/* LEFT - HERO */}
-        <div className="relative rounded-2xl overflow-hidden">
+        <div className="relative h-[55vh] overflow-hidden rounded-2xl lg:h-auto">
           <Image src={blogHeroImg} alt="Blog" fill className="object-cover" />
 
           {/* overlay */}
@@ -21,8 +21,8 @@ export default function BlogPage() {
           <Navbar />
 
           {/* BLOG TITLE */}
-          <div className="absolute bottom-8 left-8">
-            <h1 className="text-[64px] leading-none font-light tracking-wide">
+          <div className="absolute bottom-6 left-4 right-4 sm:bottom-8 sm:left-8">
+            <h1 className="text-[2.7rem] leading-none font-light tracking-[0.12em] sm:text-[64px] sm:tracking-wide">
               BLOG
             </h1>
           </div>
@@ -35,7 +35,7 @@ export default function BlogPage() {
             style={{ height: "-webkit-fill-available" }}
           >
             {/* HEADER */}
-            <div className="mb-8 flex items-center justify-between gap-4">
+            <div className="mb-8 flex flex-wrap items-center justify-center gap-4 sm:justify-between">
               <SideOrnament direction="left" />
               <div className="text-center">
                 <p className="text-[12px] tracking-[0.4em] text-[#EFE7D2]/70">
@@ -54,7 +54,7 @@ export default function BlogPage() {
                 <Link
                   key={i}
                   href={`/blog/${item.slug}`}
-                  className="flex gap-4 group cursor-pointer transition"
+                  className="group flex gap-4 transition"
                 >
                   {/* IMAGE */}
                   <div className="relative w-[80px] h-[80px] rounded-lg overflow-hidden flex-shrink-0">
@@ -67,8 +67,8 @@ export default function BlogPage() {
                   </div>
 
                   {/* TEXT */}
-                  <div className="flex flex-col justify-between">
-                    <div className="flex items-center gap-2">
+                  <div className="flex min-w-0 flex-col justify-between">
+                    <div className="flex flex-wrap items-center gap-2">
                       <SideOrnament direction="left" />
                       <span className="text-[9px] tracking-[0.3em] text-[#EFE7D2]/40">
                         {item.date}

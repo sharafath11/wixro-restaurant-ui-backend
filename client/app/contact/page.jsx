@@ -31,8 +31,8 @@ export default function ContactPage() {
 
             <NavBar />
 
-            <div className="absolute bottom-6 left-6">
-              <h1 className="text-[56px] font-light tracking-[0.2em] sm:text-[64px] lg:text-[72px]">
+            <div className="absolute bottom-5 left-4 right-4 sm:bottom-6 sm:left-6">
+              <h1 className="text-[2.65rem] font-light tracking-[0.18em] sm:text-[64px] lg:text-[72px]">
                 CONTACT
               </h1>
             </div>
@@ -50,7 +50,7 @@ export default function ContactPage() {
                 {/* OPENING HOURS */}
                 <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] px-5 py-5">
                   <div className="text-center">
-                    <div className="flex items-center justify-center gap-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/70">
+                    <div className="flex flex-wrap items-center justify-center gap-3 text-[10px] tracking-[0.35em] text-[#EFE7D2]/70">
                       <SideOrnament
                         direction="left"
                         diamondClassName="border-[#EFE7D21A]"
@@ -67,7 +67,7 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  <div className="mt-4 space-y-[25px] text-[10px] tracking-[0.25em] text-[#EFE7D2]/55">
+                  <div className="mt-4 space-y-4 text-[10px] tracking-[0.18em] text-[#EFE7D2]/55 sm:space-y-[25px] sm:tracking-[0.25em]">
                     {[
                       "Monday",
                       "Tuesday",
@@ -78,11 +78,11 @@ export default function ContactPage() {
                     ].map((day) => (
                       <div
                         key={day}
-                        className="flex items-center justify-between gap-5"
+                        className="grid grid-cols-1 gap-1 sm:flex sm:items-center sm:justify-between sm:gap-5"
                       >
                         <span>{day}</span>
 
-                        <span className="mx-2 flex-1 overflow-hidden whitespace-nowrap text-[#EFE7D226]">
+                        <span className="hidden text-[#EFE7D226] sm:mx-2 sm:block sm:flex-1 sm:overflow-hidden sm:whitespace-nowrap">
                           ........................
                         </span>
 
@@ -120,11 +120,11 @@ export default function ContactPage() {
                     href="https://www.google.com/maps/search/?api=1&query=23+Greenfield+Avenue+Prague+120+00"
                     target="_blank"
                     rel="noreferrer"
-                    className="absolute -bottom-[10px] right-0 flex items-center gap-4 bg-black/90 px-4 py-0 pl-7 text-[11px] font-semibold uppercase tracking-widest text-[#EFE7D2]"
-                    style={{ height: "48px", borderRadius: "48px 0 0 48px" }}
+                    className="absolute bottom-3 right-0 flex max-w-[calc(100%-12px)] items-center gap-3 bg-black/90 px-4 py-0 pl-5 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#EFE7D2] sm:gap-4 sm:pl-7 sm:text-[11px] sm:tracking-widest"
+                    style={{ height: "44px", borderRadius: "44px 0 0 44px" }}
                   >
-                    <span>SHOW ROUTE</span>
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#EFE7D2]/50">
+                    <span className="truncate">SHOW ROUTE</span>
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#EFE7D2]/50 sm:h-8 sm:w-8">
                       →
                     </span>
                   </Link>
@@ -137,23 +137,27 @@ export default function ContactPage() {
                     </p>
                   </div>
 
-                  <div className="mt-5 space-y-4 text-[10px] tracking-[0.3em] text-[#EFE7D2]/55">
+                  <div className="mt-5 space-y-4 text-[10px] tracking-[0.24em] text-[#EFE7D2]/55 sm:tracking-[0.3em]">
                     {/* ADDRESS */}
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                       <span>ADDRESS</span>
-                      <span>23 Greenfield Avenue, Prague 120 00</span>
+                      <span className="break-words text-left sm:max-w-[65%] sm:text-right">
+                        23 Greenfield Avenue, Prague 120 00
+                      </span>
                     </div>
 
                     {/* PHONE */}
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                       <span>PHONE</span>
-                      <span>+420 555 86</span>
+                      <span className="text-left sm:text-right">+420 555 86</span>
                     </div>
 
                     {/* EMAIL */}
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                       <span>EMAIL</span>
-                      <span>contact@qitchen.co</span>
+                      <span className="break-all text-left sm:text-right">
+                        contact@qitchen.co
+                      </span>
                     </div>
 
                     {/* FOLLOW */}
