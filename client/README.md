@@ -1,36 +1,166 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Qitchen
+
+A responsive restaurant website built with Next.js, React, Tailwind CSS v4, and Framer Motion.
+
+This project presents a premium sushi brand experience with a cinematic landing page, menu browsing, reservation form, blog pages, about section, and contact page.
+
+## Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- `next/image` and `next/font`
+
+## Features
+
+- Responsive layouts across homepage and inner pages
+- App Router based Next.js structure
+- Animated hero and navigation interactions
+- Menu page driven by local data
+- Blog listing page with dynamic blog detail routes
+- Reservation and contact page layouts
+- Reusable UI components for navigation, ornaments, cards, and footer meta
+
+## Pages
+
+- `/` - home landing page
+- `/menu` - sushi menu categories and items
+- `/about` - brand story and visual showcase
+- `/reservation` - reservation form UI
+- `/contact` - opening hours, gallery, map, and contact info
+- `/blog` - blog listing
+- `/blog/[slug]` - blog detail page
+
+## Project Structure
+
+```text
+client/
+├── app/
+│   ├── about/
+│   ├── blog/
+│   │   └── [slug]/
+│   ├── components/
+│   ├── contact/
+│   ├── data/
+│   ├── menu/
+│   ├── reservation/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── public/
+│   └── images/
+├── next.config.ts
+├── package.json
+└── README.md
+```
+
+## Key Folders
+
+### `app/components`
+
+Reusable UI building blocks such as:
+
+- `Navbar.tsx`
+- `Sidebar.tsx`
+- `Hero.tsx`
+- `CardItem.tsx`
+- `FooterMeta.tsx`
+- `Ornament.tsx`
+
+### `app/data`
+
+Static content used to render pages:
+
+- `menuData.ts`
+- `blogData.ts`
+- `sideCardsData.ts`
+
+### `public/images`
+
+Contains the local image assets used by the home page, menu, blog, about, contact, and reservation pages.
 
 ## Getting Started
 
-First, run the development server:
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev
+```
 
-## Learn More
+Starts the local development server.
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Builds the app for production.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+Starts the production server after building.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run lint
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Runs ESLint checks.
+
+## Styling
+
+- Tailwind CSS v4 is configured through `globals.css`
+- Google fonts are loaded in `app/layout.tsx`
+- The visual direction uses a dark luxury theme with serif display typography and soft gold text accents
+
+## Animation
+
+Framer Motion is used for lightweight UI motion such as:
+
+- navbar entrance
+- hero entrance
+- hover feedback on cards
+- page-level motion on the menu screen
+
+## Content Model
+
+The site currently uses local static data instead of a CMS or backend.
+
+- Menu items are stored in `app/data/menuData.ts`
+- Blog list and blog detail content are stored in `app/data/blogData.ts`
+- Home side cards are stored in `app/data/sideCardsData.ts`
+
+## Notes
+
+- The reservation page currently provides a UI form only. It is not connected to a backend or email service yet.
+- Blog detail pages are statically generated from local blog data.
+- There is a side-card link in `app/data/sideCardsData.ts` pointing to `/ourrestorunt`, but that route does not currently exist.
+
+
+## Linting Status
+
+The project passes:
+
+```bash
+npm run lint
+```
+
+## License
+
+This project is currently unlicensed unless your team defines one separately.
