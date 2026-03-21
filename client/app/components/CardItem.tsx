@@ -12,11 +12,11 @@ type CardItemProps = {
 
 export default function CardItem({ title, imageUrl, href }: CardItemProps) {
   return (
-    <Link href={href} className="block">
+    <Link href={href} className="block h-full flex-1">
       <motion.div
         whileHover={{ scale: 1.03 }}
         transition={{ type: "spring", stiffness: 260, damping: 18 }}
-        className="group relative h-[170px] w-full overflow-hidden rounded-2xl border border-[#EFE7D2]/20 bg-black/30 p-4 shadow-lg shadow-black/30 sm:h-[180px] md:h-[150px] lg:h-[190px]"
+        className="group relative h-[170px] w-full overflow-hidden rounded-2xl border border-[#EFE7D2]/20 bg-black/30 p-4 shadow-lg shadow-black/30 sm:h-[180px] md:h-[150px] lg:h-full"
       >
         <Image
           src={imageUrl}

@@ -9,17 +9,17 @@ export default function AboutPage() {
   const aboutImage2 = "/images/about-image-2.jpg";
 
   return (
-    <main className="min-h-screen bg-black text-[#EFE7D2]">
-      <div className="px-4 py-6 lg:px-8 lg:py-8">
-        {/* MAIN GRID */}
-        <section className="grid min-h-[calc(100vh-64px)] gap-6 lg:grid-cols-[50%_45%]">
+    <main className="min-h-screen w-full bg-black text-[#EFE7D2]">
+      <div className="px-4 py-5 lg:px-8 lg:py-6">
+        <section className="grid min-h-[calc(100vh-48px)] gap-5 lg:grid-cols-[50%_45%]">
           {/* LEFT HERO */}
-          <div className="relative h-[75vh] min-h-[560px] overflow-hidden rounded-2xl border border-[#EFE7D21A] lg:h-full">
+          <section className="relative h-[55vh] w-full overflow-hidden rounded-2xl border border-[#EFE7D226] lg:h-auto">
             <Image
               src={img}
               alt="Sushi preparation"
               fill
               priority
+              sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover scale-[1.02]"
             />
 
@@ -37,19 +37,19 @@ export default function AboutPage() {
                 ABOUT
               </h1>
             </div>
-          </div>
+          </section>
 
           {/* RIGHT PANEL */}
-          <div className="flex flex-col">
+          <section className="flex w-full flex-col">
             <div
-              className="rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6"
+              className="rounded-2xl border border-[#EFE7D226] bg-[#0a0a0a] px-5 py-6 lg:px-10"
               style={{ height: "-webkit-fill-available" }}
             >
-              <div className="grid gap-4">
+              <div className="grid gap-3">
               {/* TOP SECTION */}
-                <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+                <div className="grid gap-3 lg:grid-cols-[1.15fr_0.85fr]">
                 {/* TEXT */}
-                  <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-6 flex flex-col gap-4">
+                  <div className="rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] p-5 flex flex-col gap-3">
                   <h2 className="text-[18px] leading-[1.3] tracking-[0.16em] text-[#EFE7D2]/90">
                     SUSHI ARTISTRY <br /> REDEFINED
                   </h2>
@@ -62,18 +62,19 @@ export default function AboutPage() {
                 </div>
 
                 {/* IMAGE */}
-                  <div className="relative h-[220px] overflow-hidden rounded-2xl border border-[#EFE7D21A]">
+                  <div className="relative h-[190px] overflow-hidden rounded-2xl border border-[#EFE7D21A]">
                   <Image
                     src={aboutImage1}
                     alt="Restaurant interior"
                     fill
+                    sizes="(min-width: 1024px) 50vw, 100vw"
                     className="object-cover"
                   />
                 </div>
               </div>
 
               {/* AWARDS */}
-                <div className="grid gap-4 sm:grid-cols-3">
+                <div className="grid gap-3 sm:grid-cols-3">
                 {[
                   {
                     label: "TRIP ADVISOR",
@@ -93,7 +94,7 @@ export default function AboutPage() {
                 ].map((item) => (
                   <div
                     key={item.label}
-                    className="relative rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] py-5 text-center overflow-hidden"
+                    className="relative overflow-hidden rounded-2xl border border-[#EFE7D21A] bg-[#0b0b0b] py-4 text-center"
                   >
                     {/* subtle glow (same as before) */}
                     <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.06),transparent_60%)] opacity-40" />
@@ -124,19 +125,20 @@ export default function AboutPage() {
               </div>
 
               {/* LOWER SECTION */}
-                <div className="grid gap-4 lg:grid-cols-2">
+                <div className="grid gap-3 lg:grid-cols-2">
                 {/* IMAGE */}
-                  <div className="relative h-[200px] overflow-hidden rounded-xl border border-[#EFE7D21A] lg:h-auto">
+                  <div className="relative h-[150px] overflow-hidden rounded-xl border border-[#EFE7D21A] lg:h-auto">
                   <Image
                     src={aboutImage2}
                     alt="Chef cooking"
                     fill
+                    sizes="(min-width: 1024px) 50vw, 100vw"
                     className="object-cover scale-[1.03]"
                   />
                 </div>
 
                 {/* STORY */}
-                  <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-6 text-center">
+                  <div className="flex flex-col justify-center rounded-xl border border-[#EFE7D21A] bg-[#0d0d0d] px-5 py-5 text-center">
                   <div className="flex items-center justify-center gap-3">
                     <SideOrnament
                       direction="left"
@@ -155,19 +157,18 @@ export default function AboutPage() {
 
                   <p className="mt-4 max-w-[320px] text-[12px] leading-[1.8] text-[#EFE7D2]/50 mx-auto">
                     Founded with a passion for culinary excellence, Qitchen&apos;s
-                    journey began in the heart of Prague. Over years, it evolved
-                    into a haven for sushi enthusiasts, celebrated for its
-                    artful mastery and devotion to redefining gastronomy.
+                    journey began in Prague and evolved into a destination for
+                    sushi enthusiasts, defined by craft and modern gastronomy.
                   </p>
                 </div>
               </div>
 
               </div>
             </div>
-            <div className="mt-6">
+            <div className="mt-3">
               <FooterMeta />
             </div>
-          </div>
+          </section>
         </section>
       </div>
     </main>

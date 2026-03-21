@@ -19,7 +19,7 @@ export default function ContactPage() {
       <div className="px-4 py-6 lg:px-8 lg:py-8">
         <section className="grid min-h-[calc(100vh-64px)] gap-6 lg:grid-cols-[50%_45%]">
           {/* LEFT HERO */}
-          <div className="relative h-[75vh] min-h-[560px] overflow-hidden rounded-2xl border border-[#EFE7D21A] lg:h-full">
+          <section className="relative h-[55vh] w-full overflow-hidden rounded-2xl border border-[#EFE7D21A] lg:h-auto">
             <Image
               src={contactHeroImg}
               alt="Contact hero"
@@ -36,10 +36,10 @@ export default function ContactPage() {
                 CONTACT
               </h1>
             </div>
-          </div>
+          </section>
 
           {/* RIGHT SIDE */}
-          <div className="flex flex-col">
+          <section className="flex w-full flex-col">
             <div
               className="rounded-2xl border border-[#EFE7D21A] bg-[#0a0a0a] p-6"
               style={{ height: "-webkit-fill-available" }}
@@ -230,7 +230,7 @@ export default function ContactPage() {
             <div className="w-full pt-4">
               <FooterMeta />
             </div>
-          </div>
+          </section>
         </section>
       </div>
     </main>

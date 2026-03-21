@@ -7,10 +7,10 @@ const heroImage = "/images/susi.png";
 
 export default function Home() {
   return (
-    <main className="min-h-screen w-full bg-black p-6 md:p-8">
-      <Navbar />
-      <div className="grid h-full grid-cols-1 gap-5 lg:h-[calc(100vh-3rem)] lg:grid-cols-[3fr_1fr]">
-        <section className="relative h-[60vh] overflow-hidden rounded-2xl lg:h-full">
+    <main className="min-h-screen w-full bg-black text-[#EFE7D2]">
+      <div className="flex min-h-screen w-full flex-col gap-5 bg-black px-4 py-6 sm:px-6 sm:py-8 lg:flex-row lg:gap-6 lg:px-8">
+        <section className="relative h-[55vh] w-full overflow-hidden rounded-2xl border border-[#EFE7D226] lg:h-auto lg:w-3/4">
+          <Navbar />
           <Image
             src={heroImage}
             alt="Assorted sushi platter"
@@ -23,9 +23,14 @@ export default function Home() {
           <Hero />
         </section>
 
-        <aside className="h-full">
-          <SideCards />
-        </aside>
+        <section className="w-full lg:w-1/4">
+          <div
+            className="rounded-2xl border border-[#EFE7D226] bg-[#0a0a0a] p-4 sm:p-5"
+            style={{ height: "-webkit-fill-available" }}
+          >
+            <SideCards />
+          </div>
+        </section>
       </div>
     </main>
   );

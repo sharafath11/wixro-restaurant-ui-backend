@@ -36,7 +36,7 @@ export default async function BlogDetailsPage({
   return (
     <main className="min-h-screen bg-[#0a0a0a] p-[18px] text-[#EFE7D2]">
       <div className="grid gap-[18px] lg:grid-cols-[1.08fr_0.92fr]">
-        <section className="relative h-[88vh] overflow-hidden rounded-[18px]">
+        <section className="relative h-[55vh] overflow-hidden rounded-[18px] lg:h-auto">
           <Image
             src={blogItem.image}
             alt={blogItem.title}
